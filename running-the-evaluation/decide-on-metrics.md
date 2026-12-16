@@ -42,6 +42,6 @@ In addition to these, you may want to specify negative metrics (or safety guardr
 
 <summary>💬 Want to suggest edits or provide feedback?</summary>
 
-{% embed url="https://tally.so/r/A788l0?originPage=level-2-product-evaluation%2Foverview" %}
+{% embed url="https://tally.so/r/A788l0?originPage=level-2-product-evaluation%2Fhow-is-level-2-evaluation-performed%2Fdecide-on-metrics" %}
 
 </details>
