@@ -85,6 +85,6 @@ This tool helps funders assess the evaluation maturity of organizations building
 
 <summary>💬 Want to suggest edits or provide feedback?</summary>
 
-{% embed url="https://tally.so/r/A788l0?originPage=references%2Fadditional-resources" %}
+{% embed url="https://tally.so/r/A788l0?originPage=references%2Fresources-for-funders" %}
 
 </details>

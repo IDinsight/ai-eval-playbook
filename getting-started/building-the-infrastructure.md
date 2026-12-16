@@ -203,7 +203,7 @@ Throughout experimentation, maintain version control by logging every change to 
 
 <summary>💬 Want to suggest edits or provide feedback?</summary>
 
-{% embed url="https://tally.so/r/A788l0?originPage=level-1-model-evaluation%2Foverview" %}
+{% embed url="https://tally.so/r/A788l0?originPage=overview%2Fbuilding-blocks-for-genai-evaluation%2Fbuilding-the-infrastructure" %}
 
 </details>
 
