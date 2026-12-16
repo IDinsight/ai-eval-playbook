@@ -98,6 +98,6 @@ This section of the Playbook **outlines the two foundational pillars of your eva
 
 <summary>💬 Want to suggest edits or provide feedback?</summary>
 
-{% embed url="https://tally.so/r/A788l0?originPage=level-1-model-evaluation%2Foverview" %}
+{% embed url="https://tally.so/r/A788l0?originPage=overview%2Fabout-this-playbook" %}
 
 </details>
