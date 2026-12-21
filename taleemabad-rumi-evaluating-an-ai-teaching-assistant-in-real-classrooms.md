@@ -1,3 +1,26 @@
+---
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: false
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
+---
+
 # Taleemabad — Rumi: evaluating an AI teaching assistant in real classrooms
 
 How Taleemabad evaluated Rumi, an open-source WhatsApp teaching assistant that gives teachers lesson plans, feedback on classroom recordings, and reading assessments, across the playbook's four levels — and the design choices behind each evaluation.
