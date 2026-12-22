@@ -23,9 +23,9 @@ layout:
 
 # Intelehealth —  Ayu: evaluating AI diagnosis and treatment suggestions for remote doctors
 
-How Intelehealth evaluated Ayu, an AI assistant that helps remote doctors with diagnosis and treatment planning in a telemedicine programme in rural India, across the playbook's four levels — and the design choices behind each evaluation.
+How Intelehealth evaluated Ayu, an AI assistant that helps remote doctors with diagnosis and treatment planning in a telemedicine program in rural India, across the playbook's four levels — and the design choices behind each evaluation.
 
-**Health** | **Product maturity:** Pilot | **Impact evidence:** Observational | **Evaluation window:** 2025–2026, ongoing | **Last updated:** December 2026
+**Sector:** Health | **Product maturity:** Pilot | **Impact evidence:** Observational | **Evaluation window:** 2025–2026, ongoing | **Last updated:** December 2026
 
 #### How the product is expected to create value
 
@@ -33,22 +33,14 @@ How Intelehealth evaluated Ayu, an AI assistant that helps remote doctors with d
 
 #### At a glance
 
-|                        |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
-| ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Organization**       | Intelehealth Inc., a 501(c)(3) nonprofit in the United States and a Section 8 company in India. Ayu is proprietary for now; Intelehealth intends to open-source it over time. Intelehealth's telemedicine platform is open source and recognized as a Digital Public Good.                                                                                                                                                                                                        |
-| **What the tool does** | Helps the frontline health worker record a complete patient history, and gives the remote doctor a ranked top-five list of likely diagnoses with rationale and a draft treatment plan — medicines, tests, referral, and advice — every item of which the doctor must confirm                                                                                                                                                                                                      |
-| **Primary user**       | Remote doctors. Health workers enter the history but never see the AI's suggestions, and neither do patients; patients benefit through the doctor's care.                                                                                                                                                                                                                                                                                                                         |
-| **Reach**              | 5 doctors using the AI's suggestions across two programmes, in Maharashtra and Jharkhand, with suggestions generated and used in about 500 cases a month since going live in January 2026 _(platform and EHR data)_. A further 30 doctors used it in studies for two to three months.                                                                                                                                                                                             |
-| **Delivery channel**   | An Android app for health workers and a web app for doctors, on Intelehealth's telemedicine platform; the diagnosis and treatment engines run as backend services.                                                                                                                                                                                                                                                                                                                |
-| **Scope**              | Ayu's diagnosis and treatment suggestions for doctors — not Intelehealth's wider telemedicine platform. Research tracks on other diagnosis and dosage engines are covered where they were evaluated. The planned trial evaluates the Ayu platform as a whole package, including structured history-taking and patient reminders, so it will not isolate the AI's specific contribution to improving patient outcomes.                                                             |
-| **Service context**    | Embedded in the Nashik Arogya Sampada programme, which serves about 296,000 people in 28 tribal villages in Maharashtra and has seen 17,000 patients to date, with a pilot in Lohardaga district, Jharkhand (Arogyapath). The constraint is doctor supply: community health workers take a structured history on a mobile app, and a remote doctor reviews it with the AI's suggestions. The doctor confirms every item; the AI supports the doctor rather than replacing anyone. |
+<table data-search="false"><thead><tr><th></th><th></th></tr></thead><tbody><tr><td><strong>Organization</strong></td><td>Intelehealth Inc., a 501(c)(3) nonprofit in the United States and a Section 8 company in India. Ayu is proprietary for now; Intelehealth intends to open-source it over time. Intelehealth's telemedicine platform is open source and recognized as a Digital Public Good.</td></tr><tr><td><strong>What the tool does</strong></td><td>Helps the frontline health worker record a complete patient history, and gives the remote doctor a ranked top-five list of likely diagnoses with rationale and a draft treatment plan — medicines, tests, referral, and advice — every item of which the doctor must confirm.</td></tr><tr><td><strong>Primary user</strong></td><td>Remote doctors. Health workers enter the history but never see the AI's suggestions, and neither do patients; patients benefit through the doctor's care.</td></tr><tr><td><strong>Reach</strong></td><td>5 doctors using the AI's suggestions across two programs, in Maharashtra and Jharkhand, with suggestions generated and used in about 500 cases a month since going live in January 2026 <em>(platform and EHR data)</em>. A further 30 doctors used it in studies for two to three months.</td></tr><tr><td><strong>Delivery channel</strong></td><td>An Android app for health workers and a web app for doctors, on Intelehealth's telemedicine platform; the diagnosis and treatment engines run as backend services.</td></tr><tr><td><strong>Scope</strong></td><td>Ayu's diagnosis and treatment suggestions for doctors — not Intelehealth's wider telemedicine platform. Research tracks on other diagnosis and dosage engines are covered where they were evaluated. The planned trial evaluates the Ayu platform as a whole package, including structured history-taking and patient reminders, so it will not isolate the AI's specific contribution to improving patient outcomes.</td></tr><tr><td><strong>Service context</strong></td><td>Embedded in the Nashik Arogya Sampada program, which serves about 296,000 people in 28 tribal villages in Maharashtra and has seen 17,000 patients to date, with a pilot in Lohardaga district, Jharkhand (Arogyapath). The constraint is doctor supply: community health workers take a structured history on a mobile app, and a remote doctor reviews it with the AI's suggestions. The doctor confirms every item; the AI supports the doctor rather than replacing anyone.</td></tr></tbody></table>
 
 #### Evaluation coverage
 
-|                   | L1 Model                                                                                             | L2 Product                                | L3 User                                                                                                 | L4 Impact                                                                             |
-| ----------------- | ---------------------------------------------------------------------------------------------------- | ----------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| **Depth**         | ● Substantive                                                                                        | ● Substantive                             | ● Substantive                                                                                           | ◐ Partial                                                                             |
-| **Evidence base** | 1,000 unseen real case records in the diagnosis benchmark; 140 bridge-test cases, real and synthetic | 2 doctors; 600 live consultations audited | 20 clinicians in a randomized vignette study (1,000 cases); interviews with study and programme doctors | Cluster RCT planned across 30 health centres; about 2,640 consultations to be audited |
+|                   | L1 Model                                                                                             | L2 Product                                | L3 User                                                                                               | L4 Impact                                                                             |
+| ----------------- | ---------------------------------------------------------------------------------------------------- | ----------------------------------------- | ----------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| **Depth**         | ● Substantive                                                                                        | ● Substantive                             | ● Substantive                                                                                         | ◐ Partial                                                                             |
+| **Evidence base** | 1,000 unseen real case records in the diagnosis benchmark; 140 bridge-test cases, real and synthetic | 2 doctors; 600 live consultations audited | 20 clinicians in a randomized vignette study (1,000 cases); interviews with study and program doctors | Cluster RCT planned across 30 health centres; about 2,640 consultations to be audited |
 
 ***
 
@@ -58,7 +50,7 @@ How Intelehealth evaluated Ayu, an AI assistant that helps remote doctors with d
 
 **Decision problem.** Before doctors relied on it in live consultations, was the AI accurate enough on real local cases, and safe enough — and which model and engine should run it, at what cost?
 
-**What they did.** Benchmarked 16 models on records from the Nashik programme — 266 cases to optimise prompts and 1,000 unseen cases to evaluate them — with clinicians and model judges scoring; bench-tested treatment plans on 73 curated cases; and ran a failure-mode analysis in which clinical, technical, and business teams scored 133 ways the system could fail.
+**What they did.** Benchmarked 16 models on records from the Nashik program — 266 cases to optimize prompts and 1,000 unseen cases to evaluate them — with clinicians and model judges scoring; bench-tested treatment plans on 73 curated cases; and ran a failure-mode analysis in which clinical, technical, and business teams scored 133 ways the system could fail.
 
 **What changed.** Every critical patient-safety failure mode had to be fixed before go-live, so a mitigation sprint added input checks, removal of personal health information, mandatory allergy and current-medication context, a standard medicine dictionary, and a stronger warning against over-trusting the AI, with the top five diagnoses shown with equal weight. Testing also moved dosing from an LLM to a tabular machine-learning model, because LLMs invented doses, and has moved diagnosis to a knowledge graph, because LLM answers varied from run to run.
 
@@ -74,7 +66,7 @@ Targets exist for most measures: top-five accuracy of at least 95%, top-one of a
 
 **Golden dataset** _(playbook L1 step 3)_
 
-All core test sets are real records: 266 cases for prompt optimisation; 1,000 unseen cases for evaluation, each with a single diagnosis and excluding cases that depend on an image; 73 cases for treatment plans; 500 multimodal dermatology cases; and, for the dosage model, 27,348 cleaned prescription records from 7,152 patients. Only the 140-case bridge test, used to check prompt changes before release, mixes real and synthetic cases.
+All core test sets are real records: 266 cases for prompt optimization; 1,000 unseen cases for evaluation, each with a single diagnosis and excluding cases that depend on an image; 73 cases for treatment plans; 500 multimodal dermatology cases; and, for the dosage model, 27,348 cleaned prescription records from 7,152 patients. Only the 140-case bridge test, used to check prompt changes before release, mixes real and synthetic cases.
 
 **Scoring, error analysis, automation** _(playbook L1 steps 4–5)_
 
@@ -82,9 +74,9 @@ Clinicians act as judges for the model leaderboard and treatment scoring, and a 
 
 In the Nashik field study, human evaluators scored 600 live cases just after go-live. They found no fabricated content, but only 68.6% of LLM-suggested medicines were fully correct, against a target of 85%, and about 31% of cases had at least one suggested drug that was not indicated — suggestions a doctor must confirm before anything is prescribed. Wrong medicine names were the most common error, at 26% of medicines, ahead of duration (3.4%), dose (2.8%), and frequency (2.7%). Failures are grouped by process step and category: medication safety carried the highest mean risk score (63), and recurring patterns included missing context such as pregnancy, blind spots when patients had several conditions, and under-weighting of conditions common locally.
 
-When an LLM judge later scored the same go-live outputs on the same 600 cases, the picture changed sharply: 53.5% of medicines were fully correct rather than 68.6%, and 78.5% of cases had a non-indicated drug rather than 31%. Intelehealth describes the LLM judge as stricter than its human evaluators. The gap is a finding in itself: the choice of judge alone moved a headline safety figure by more than 40 points, so results are only comparable when the same judge scores both.
+When an LLM judge later scored the same go-live outputs on the same 600 cases, the picture changed sharply: 53.5% of medicines were fully correct rather than 68.6%, and 78.5% of cases had a non-indicated drug rather than 31%. Intelehealth describes the LLM judge as stricter than its human evaluators. The choice of judge alone moved a headline safety figure by more than 40 points.
 
-Intelehealth has since built a deterministic dosage calculator, separate from the LLM and trained on real prescriptions, with safety checks on contraindications (for example, ensuring a pregnant woman receives no medicines that are harmful in pregnancy), maximum dose by age, and drug-to-drug interactions, on the view that models alone are not reliable enough for choosing medicine combinations and doses. Scored by the same LLM judge on the same 600 cases, the improved engine raised medicines fully correct from 53.5% to 78.7%, still short of the 85% target; cut cases with a non-indicated drug from 78.5% to 10.1%; and cut cases with a wrong medicine name from 38.5% to 11.2%.
+Intelehealth has since built a deterministic dosage calculator, separate from the LLM and trained on real prescriptions, with safety checks on contraindications (for example, ensuring a pregnant woman receives no medicines that are harmful in pregnancy), maximum dose by age, and drug-to-drug interactions, on the view that models alone are not reliable enough for choosing medicine combinations and doses. Scored by the same LLM judge on the same 600 cases, the improved engine raised medicines fully correct from 53.5% to 78.7%, cut cases with a non-indicated drug from 78.5% to 10.1% and cut cases with a wrong medicine name from 38.5% to 11.2%.
 
 Every change carries acceptance criteria, followed by regression and sanity testing and a backup before release; prompt changes go through the bridge test with clinical sign-off, and the failure-mode register is kept up to date.
 
@@ -94,7 +86,7 @@ The failure-mode analysis served as a structured stress test, with about 25 staf
 
 **Alternatives considered, and tools**
 
-Medically fine-tuned LLMs, reasoning models, and reinforcement learning gave **no accuracy gain over prompt optimisation**. **GPT-4.1** was dropped after the weakest results on the 266-case set (53.7% top-one) at high cost, and **Llama 4** was favoured for the data control that government buyers prefer. For dosing, **TabPFN** was more accurate than **LightGBM** on every target (4.3 points on average) but LightGBM is faster, smaller, and easier to explain, so the team uses TabPFN only where it gains at least four points. A retrieval-based dosage engine, grounded in in-house guidelines, was added to give treatment plans more context and make doses more consistent. For diagnosis, a **knowledge graph** gives the same answer to the same input, with an evidence trail and grounding; top-one accuracy rose from about 78% with a pure LLM to 81.9% with the knowledge graph and 86% with an added re-ranker, on held-out cases. Full inventory in the Tools section below.
+Medically fine-tuned LLMs, reasoning models, and reinforcement learning gave **no accuracy gain over prompt optimization**. **GPT-4.1** was dropped after the weakest results on the 266-case set (53.7% top-one) at high cost, and **Llama 4** was favoured for the data control that government buyers prefer. For dosing, **TabPFN** was more accurate than **LightGBM** on every target (4.3 points on average) but LightGBM is faster, smaller, and easier to explain, so the team uses TabPFN only where it gains at least four points. A retrieval-based dosage engine, grounded in in-house guidelines, was added to give treatment plans more context and make doses more consistent. For diagnosis, a **knowledge graph** gives the same answer to the same input, with an evidence trail and grounding; top-one accuracy rose from about 78% with a pure LLM to 81.9% with the knowledge graph and 86% with an added re-ranker, on held-out cases. Full inventory in the Tools section below.
 
 </details>
 
@@ -116,7 +108,7 @@ Medically fine-tuned LLMs, reasoning models, and reinforcement learning gave **n
 
 **Metrics and instrumentation**
 
-In Nashik, 91.5% of cases used an AI diagnosis, against a target of 65%. Consultations were about 45% shorter than a March 2025 baseline — 11.91 minutes down to 6.60 — a computed, uncontrolled comparison. Other measures include acceptance and provider trust. Live monitoring logs every prompt, output, token count, and response time, with alerts on latency and system health.
+In Nashik, 91.5% of cases used an AI diagnosis, against a target of 65%. Consultations were about 45% shorter than a March 2025 baseline — 11.91 minutes down to 6.60. Other measures include acceptance and provider trust. Live monitoring logs every prompt, output, token count, and response time, with alerts on latency and system health.
 
 **Experimentation approach** _(playbook L2, methods for experimentation)_
 
@@ -140,7 +132,7 @@ None reported.
 
 ## Level 3 — User evaluation
 
-> **Does the product change users' thoughts, feelings, knowledge and behaviour towards the development outcome?** · [Level 3 →](https://eval.playbook.org.ai/user-experience/level-3-user-evaluation/overview)
+> **Does the product change users' thoughts, feelings, knowledge and behavior towards the development outcome?** · [Level 3 →](https://eval.playbook.org.ai/user-experience/level-3-user-evaluation/overview)
 
 **Decision problem.** Does the AI make doctors more accurate and faster — and do they keep their own judgment rather than rubber-stamping its suggestions?
 
@@ -239,7 +231,7 @@ Intelehealth tracks about 20 metrics across diagnosis, treatment, investigations
 
 US dollars, 2025 and 2026. By function, about 60% of the effort is clinical, 20% technical, and 20% monitoring, learning, and evaluation. Evaluation costs only, excluding building the product. All partner-funded, with funding tied to milestones and outcomes rather than to spending categories.
 
-**Team composition.** Physicians and clinical leads for ground truth, judging, and the failure-mode analysis; community health workers and programme managers on workflow risks and data capture; AI research, engineering, operations, and data teams; a monitoring, learning, and evaluation team; leadership on funding, regulation, and partner risk; and doctors giving user feedback.
+**Team composition.** Physicians and clinical leads for ground truth, judging, and the failure-mode analysis; community health workers and program managers on workflow risks and data capture; AI research, engineering, operations, and data teams; a monitoring, learning, and evaluation team; leadership on funding, regulation, and partner risk; and doctors giving user feedback.
 
 {% hint style="info" %}
 **Hardest part.** Clinician time for ground truth — core test sets rest on one or two clinicians, and the roadmap calls for 2,500-case sets with consensus review across raters. Also upstream data quality, since the model can only reason from what the health worker records; evaluator reliability; local practice that does not always match the gold standard; and noise in real records, such as bottle volumes recorded as children's doses.
@@ -252,7 +244,7 @@ US dollars, 2025 and 2026. By function, about 60% of the effort is clinical, 20%
 **Product stack**
 
 * **Base model** — Llama 4 Maverick 17B-128E and MedGemma-27B-it, as open weights on the India AI stack. · L1, L2, L3
-* **Fine-tuning or adaptation** — prompt optimisation with DSPy and MIPROv2, with in-context lists of India-specific diagnoses and medicines; MedGemma-27B-it optimised to fp8 weights for better latency and throughput, with deterministic engines and tools. · L1, L2, L3
+* **Fine-tuning or adaptation** — prompt optimization with DSPy and MIPROv2, with in-context lists of India-specific diagnoses and medicines; MedGemma-27B-it optimized to fp8 weights for better latency and throughput, with deterministic engines and tools. · L1, L2, L3
 * **Embeddings and retrieval** — MiniLM embeddings for retrieval over a curated knowledge base indexed to ICD-11; a knowledge graph with a re-ranker, built from about 10,000 encounters covering about 330 diagnoses, in research. · L1, L2, L3
 * **Vector store or database** — OpenMRS, MongoDB, and Postgres. · L1, L2, L3, L4
 * **Schema validation** — backend API contracts and JSON validation. · L1
@@ -292,9 +284,9 @@ US dollars, 2025 and 2026. By function, about 60% of the effort is clinical, 20%
 
 <summary>Sources and reporting statement</summary>
 
-**Sources.** A written pre-work sheet, interviews with Dr. Nikesh R. Shah, Chief Health AI Officer, and Intelehealth's reviews of the draft.
+**Sources.** A written pre-work sheet, interviews with Dr. Nikesh R. Shah, Intelehealth Chief Health AI Officer, and Intelehealth's reviews of the draft.
 
-**Relationship disclosure.** Intelehealth has two active Agency Fund grants: one through the AI for Global Development (AI4GD) accelerator, from 29 December 2025, and one for health AI benchmarking, from 18 December 2025. Its relationship with the Center for Global Development is indirect: CGD partners with the Agency Fund and OpenAI on the AI4GD accelerator, of which Intelehealth is a 2026 cohort member. It has no direct relationship with IDinsight.
+**Relationship disclosure.** Intelehealth has two active Agency Fund grants: one through the AI for Global Development (AI4GD) accelerator, and one for health AI benchmarking, December 2025. Its relationship with the Center for Global Development is indirect: CGD partners with the Agency Fund and OpenAI on the AI4GD accelerator, of which Intelehealth is a 2026 cohort member. It has no direct relationship with IDinsight.
 
 **Reporting statement.** Guarantor: Dr. Nikesh R. Shah, Chief Health AI Officer. Figures are as of November 2026; study figures refer to their own periods. Figures are self-reported by the organization. Intelehealth reviewed and verified this version for factual accuracy; editorial conclusions remain with the playbook authors.
 
